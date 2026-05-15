@@ -6,7 +6,7 @@ A colorful and responsive web-based Student Result Management System developed u
 🔗 https://ilakkiya2005.github.io/student-result-system/
 
 ## 📂 GitHub Repository
-🔗 https://github.com/YOUR_USERNAME/student-result-system
+🔗 [https://github.com/YOUR_USERNAME/student-result-system](https://github.com/ILAKKIYA2005/student-result-system/blob/main/README.md)
 
 ---
 
