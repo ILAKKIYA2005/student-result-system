@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎓 Student Result Management System</h1>
+
+    <div class="form-box">
+
+        <input type="text" id="name" placeholder="Enter Student Name">
+
+        <input type="number" id="mark1" placeholder="Mark 1">
+        <input type="number" id="mark2" placeholder="Mark 2">
+        <input type="number" id="mark3" placeholder="Mark 3">
+        <input type="number" id="mark4" placeholder="Mark 4">
+        <input type="number" id="mark5" placeholder="Mark 5">
+        <input type="number" id="mark6" placeholder="Optional Subject Mark">
+
+        <button onclick="addStudent()">Add Result</button>
+
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Student Name</th>
+                <th>Total</th>
+                <th>Average</th>
+                <th>Grade</th>
+            </tr>
+        </thead>
+
+        <tbody id="resultBody">
+
+        </tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
