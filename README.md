@@ -1,54 +1,51 @@
-*# 🎓 Student Result Management System*
+# 🎓 Student Result Management System
 
+A colorful and responsive web-based Student Result Management System developed using HTML, CSS, and JavaScript.
 
+## 🚀 Live Demo
+🔗 https://ilakkiya2005.github.io/student-result-system/
 
-*A colorful web-based Student Result Management System built using HTML, CSS, and JavaScript.*
+## 📂 GitHub Repository
+🔗 https://github.com/YOUR_USERNAME/student-result-system
 
+---
 
+## 📌 Features
+- Add student details
+- Enter marks for 5 subjects
+- Optional 6th subject support
+- Automatic total calculation
+- Average calculation
+- Grade generation system
+- Responsive colorful UI
+- Simple and user-friendly interface
 
-*## Features*
+---
 
-*- Add student details*
+## 🛠️ Technologies Used
+- HTML5
+- CSS3
+- JavaScript
 
-*- Enter marks for 5 subjects*
+---
 
-*- Optional 6th subject support*
+## 📸 Project Preview
 
-*- Automatic total calculation*
+### Home Page
+- Student name input
+- Marks entry system
+- Dynamic result table
 
-*- Average calculation*
+### Result Features
+- Total calculation
+- Average calculation
+- Automatic grading
 
-*- Grade generation*
+---
 
-*- Responsive colorful UI*
+## ▶️ How to Run the Project
 
+1. Download or clone the repository
 
-
-*## Technologies Used*
-
-*- HTML*
-
-*- CSS*
-
-*- JavaScript*
-
-
-
-*## How to Run*
-
-*1. Download the project*
-
-*2. Open `index.html` in browser*
-
-
-
-*## Future Improvements*
-
-*- Database integration*
-
-*- Login authentication*
-
-*- PDF report generation*
-
-*- Search and filter system*
-
+```bash
+git clone https://github.com/YOUR_USERNAME/student-result-system.git
